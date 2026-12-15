@@ -37,7 +37,7 @@ local power_rogue = {
     rogue_charged = "rogue_charged",
 }
 local power_shaman = power_mana
-local power_warlock = power_mana
+local power_warlock = { primary = power_mana, secondary = Enum.PowerType.SoulShards }
 local power_warrior = power_rage
 
 local powerStartsAtZeroList = {
